@@ -562,4 +562,4 @@ The integration test (`test_full_pipeline_with_graph_expansion`) creates an OKF 
 
 ## License
 
-Private repository. All rights reserved.
+MIT
