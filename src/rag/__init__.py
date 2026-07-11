@@ -1,0 +1,1 @@
+"""RAG System mit OKF-Wissen, Graph-Retrieval und austauschbarer VectorDB."""
